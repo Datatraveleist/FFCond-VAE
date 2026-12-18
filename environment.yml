@@ -1,0 +1,9 @@
+name: VNGNN
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.14
+  - pip
+  - pip:
+      - -r EMS/requirements.txt
+      - -r JAK1/requirements.txt

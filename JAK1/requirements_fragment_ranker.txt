@@ -1,0 +1,6 @@
+rdkit==2026.3.3
+numpy==2.4.6
+scipy==1.16.3
+scikit-learn==1.9.0
+lightgbm==4.7.0
+joblib==1.5.3

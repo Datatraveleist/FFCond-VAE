@@ -1,0 +1,2 @@
+-r requirements_fragment_ranker.txt
+torch==2.7.1
